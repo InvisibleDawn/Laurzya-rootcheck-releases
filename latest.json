@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "notes": "### Nouveautés\n- SXM RootCheck devient Laurzya Root Check, aux couleurs de la gamme Laurzya\n- Debian 13 et Fedora\n- Français, anglais et espagnol\n- Mise à jour de la base, analyse en direct, résultats expliqués, export .txt",
+  "notes_en": "### What's new\n- SXM RootCheck becomes Laurzya Root Check, in the Laurzya look\n- Debian 13 and Fedora\n- French, English and Spanish\n- Database update, live scan, explained results, .txt export",
+  "notes_es": "### Novedades\n- SXM RootCheck se convierte en Laurzya Root Check, con el estilo Laurzya\n- Debian 13 y Fedora\n- Francés, inglés y español\n- Actualización de la base, análisis en directo, resultados explicados, exportación .txt",
+  "deb": {
+    "file": "1.0.0/laurzya-rootcheck_1.0.0_amd64.deb",
+    "sha256": "34c0735e43a2751bcb8b002eeaa7669ceea41a8beb944b468766b00be8fda2da"
+  },
+  "rpm": {
+    "file": "1.0.0/laurzya-rootcheck-1.0.0-1.x86_64.rpm",
+    "sha256": "2c81abb70393416b74eec0baaf51e3f9385a6ff8c1ced81b071d5548c8ed39b2"
+  }
+}

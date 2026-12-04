@@ -1,9 +1,20 @@
-# SXM RootCheck — versions publiques
+# Laurzya Root Check
 
-Ce dépôt public héberge uniquement les versions Fedora de **SXM RootCheck**.
+Recherche de rootkits de la gamme [Laurzya](https://laurzya.com), avec le moteur rkhunter :
+mise à jour de la base, analyse en direct, résultats expliqués simplement, export .txt. Debian et Fedora.
 
-- Distribution prise en charge : Fedora x86_64
-- Format : paquet RPM
-- Mises à jour dans l'application : vérification des releases GitHub, contrôle de taille et SHA-256, puis installation par DNF avec autorisation administrateur.
+Dernière version : **1.0.0** (français, English, español). L'application se met ensuite à jour toute seule.
 
-Les paquets officiels et notes de version sont publiés dans l'onglet **Releases**.
+**Debian / Laurzya Linux**
+```
+wget https://raw.githubusercontent.com/InvisibleDawn/Laurzya-rootcheck-releases/main/laurzya-rootcheck_latest_amd64.deb
+sudo apt install ./laurzya-rootcheck_latest_amd64.deb
+```
+
+**Fedora**
+```
+wget https://raw.githubusercontent.com/InvisibleDawn/Laurzya-rootcheck-releases/main/laurzya-rootcheck-latest.x86_64.rpm
+sudo dnf install ./laurzya-rootcheck-latest.x86_64.rpm
+```
+
+Moteur d'analyse : Rootkit Hunter (rkhunter). © 2026 Laurzya.
