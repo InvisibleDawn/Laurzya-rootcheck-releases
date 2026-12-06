@@ -1,14 +1,10 @@
 {
-  "version": "1.0.1",
-  "notes": "### Corrections\n- Fin de la fausse alerte rouge « Rootkit possible » : l'alerte ne s'affiche plus que si une vérification de rootkit trouve vraiment quelque chose",
-  "notes_en": "### Fixes\n- No more false red “Possible rootkit” alert: it now only shows when a rootkit check really finds something",
-  "notes_es": "### Correcciones\n- Fin de la falsa alerta roja «Posible rootkit»: ahora solo aparece si una comprobación de rootkits encuentra algo de verdad",
+  "version": "1.0.2",
+  "notes": "### Nouveautés\n- Nouveau logo et nouvelle icône : le manchot Tux, dans le style de Laurzya Mail. Aucun changement de fonction.",
+  "notes_en": "### What’s new\n- New logo and icon: Tux the penguin, in the Laurzya Mail style. No functional changes.",
+  "notes_es": "### Novedades\n- Nuevo logotipo e icono: el pingüino Tux, al estilo de Laurzya Mail. Sin cambios de funciones.",
   "deb": {
-    "file": "1.0.1/laurzya-rootcheck_1.0.1_amd64.deb",
-    "sha256": "2c36c70ddadc299b949c936105237544431503891f604093e75f5befa61be923"
-  },
-  "rpm": {
-    "file": "1.0.1/laurzya-rootcheck-1.0.1-1.x86_64.rpm",
-    "sha256": "435d1dd3bd92ab44fc54800bdb4f2c931fe1dbf2518a3cd57dd8e5d5926d1dfa"
+    "file": "1.0.2/laurzya-rootcheck_1.0.2_amd64.deb",
+    "sha256": "839213c5e868ca661cd8f96e8b023e2caba7de73228698ac097c926f0ea7d23c"
   }
 }
