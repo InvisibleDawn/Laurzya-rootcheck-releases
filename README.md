@@ -1,9 +1,9 @@
 # Laurzya Root Check
 
-Recherche de rootkits de la gamme [Laurzya](https://laurzya.com), avec le moteur rkhunter :
+Recherche de rootkits (rkhunter) et de virus (ClamAV) de la gamme [Laurzya](https://laurzya.com) :
 mise à jour de la base, analyse en direct, résultats expliqués simplement, export .txt. Debian et Fedora.
 
-Dernière version : **1.0.1** (français, English, español). L'application se met ensuite à jour toute seule.
+Dernière version : **1.1.0** (français, English, español). L'application se met ensuite à jour toute seule.
 
 **Debian / Laurzya Linux**
 ```
@@ -17,4 +17,4 @@ wget https://raw.githubusercontent.com/InvisibleDawn/Laurzya-rootcheck-releases/
 sudo dnf install ./laurzya-rootcheck-latest.x86_64.rpm
 ```
 
-Moteur d'analyse : Rootkit Hunter (rkhunter). © 2026 Laurzya.
+Moteurs d'analyse : Rootkit Hunter (rkhunter) et ClamAV. © 2026 Laurzya.

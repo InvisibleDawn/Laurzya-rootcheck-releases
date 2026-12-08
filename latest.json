@@ -1,10 +1,10 @@
 {
-  "version": "1.0.5",
-  "notes": "### Nouveautés\n- Le bouton Contact devient une icône enveloppe à côté du bouton des mises à jour.",
-  "notes_en": "### What’s new\n- The Contact button is now an envelope icon next to the update button.",
-  "notes_es": "### Novedades\n- El botón Contacto es ahora un icono de sobre junto al botón de actualizaciones.",
+  "version": "1.1.0",
+  "notes": "### Nouveautés\n- Recherche de virus avec ClamAV : choisis Rootkits, Virus (ClamAV) ou Les deux.\n- Virus : ton dossier personnel ou tout l'ordinateur.\n- Si ClamAV n'est pas installé, l'appli propose de l'installer avec sa base de virus.\n### Correction\n- Plus de fausse alerte rouge sur des lignes normales de rkhunter (« passwd file Found »).",
+  "notes_en": "### What’s new\n- Virus scan with ClamAV: choose Rootkits, Viruses (ClamAV) or Both.\n- Viruses: your home folder or the whole computer.\n- If ClamAV is not installed, the app offers to install it with its virus database.\n### Fix\n- No more false red alert on normal rkhunter lines (“passwd file Found”).",
+  "notes_es": "### Novedades\n- Búsqueda de virus con ClamAV: elige Rootkits, Virus (ClamAV) o Los dos.\n- Virus: tu carpeta personal o todo el ordenador.\n- Si ClamAV no está instalado, la aplicación propone instalarlo con su base de virus.\n### Corrección\n- Se acabó la falsa alerta roja en líneas normales de rkhunter («passwd file Found»).",
   "deb": {
-    "file": "1.0.5/laurzya-rootcheck_1.0.5_amd64.deb",
-    "sha256": "374088b12ac27b661cc787ef09e2dc4b03b09302c8f2fab33970edd720c8a2e9"
+    "file": "1.1.0/laurzya-rootcheck_1.1.0_amd64.deb",
+    "sha256": "a7f20fa9ca4fe4ed425198257e90d06b210f139393cf527af41eb93a4dce8133"
   }
 }
