@@ -1,10 +1,10 @@
 {
-  "version": "1.1.0",
-  "notes": "### Nouveautés\n- Recherche de virus avec ClamAV : choisis Rootkits, Virus (ClamAV) ou Les deux.\n- Virus : ton dossier personnel ou tout l'ordinateur.\n- Si ClamAV n'est pas installé, l'appli propose de l'installer avec sa base de virus.\n### Correction\n- Plus de fausse alerte rouge sur des lignes normales de rkhunter (« passwd file Found »).",
-  "notes_en": "### What’s new\n- Virus scan with ClamAV: choose Rootkits, Viruses (ClamAV) or Both.\n- Viruses: your home folder or the whole computer.\n- If ClamAV is not installed, the app offers to install it with its virus database.\n### Fix\n- No more false red alert on normal rkhunter lines (“passwd file Found”).",
-  "notes_es": "### Novedades\n- Búsqueda de virus con ClamAV: elige Rootkits, Virus (ClamAV) o Los dos.\n- Virus: tu carpeta personal o todo el ordenador.\n- Si ClamAV no está instalado, la aplicación propone instalarlo con su base de virus.\n### Corrección\n- Se acabó la falsa alerta roja en líneas normales de rkhunter («passwd file Found»).",
+  "version": "1.1.1",
+  "notes": "### Nouveautés\n- Laurzya Root Check devient **Laurzya Scan** : elle cherche les rootkits et les virus.\n- Rien à réinstaller : tes analyses et les mises à jour continuent comme avant.",
+  "notes_en": "### What’s new\n- Laurzya Root Check is now **Laurzya Scan**: it looks for rootkits and viruses.\n- Nothing to reinstall: your scans and updates keep working as before.",
+  "notes_es": "### Novedades\n- Laurzya Root Check pasa a llamarse **Laurzya Scan**: busca rootkits y virus.\n- Nada que reinstalar: tus análisis y las actualizaciones siguen como antes.",
   "deb": {
-    "file": "1.1.0/laurzya-rootcheck_1.1.0_amd64.deb",
-    "sha256": "a7f20fa9ca4fe4ed425198257e90d06b210f139393cf527af41eb93a4dce8133"
+    "file": "1.1.1/laurzya-rootcheck_1.1.1_amd64.deb",
+    "sha256": "c369d37d7b1b7affc2599878c8b1a60af155ba97d83b1b7791860e69cda4753a"
   }
 }
