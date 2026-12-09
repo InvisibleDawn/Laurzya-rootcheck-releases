@@ -1,10 +1,10 @@
 {
-  "version": "1.3.0",
-  "notes": "### Nouveautés\n- Nouveau choix **Tout (scan complet)** : rootkits, virus et audit Lynis en une seule fois, avec un seul mot de passe.\n- Export .txt du scan complet (les trois résultats) et bouton d'export de l'audit Lynis.",
-  "notes_en": "### What’s new\n- New **Everything (full scan)** choice: rootkits, viruses and Lynis audit in one go, with a single password.\n- .txt export of the full scan (all three results) and an export button for the Lynis audit.",
-  "notes_es": "### Novedades\n- Nueva opción **Todo (análisis completo)**: rootkits, virus y auditoría Lynis de una vez, con una sola contraseña.\n- Exportación en .txt del análisis completo (los tres resultados) y botón de exportación de la auditoría Lynis.",
+  "version": "1.3.1",
+  "notes": "### Correction\n- On peut maintenant **arrêter une analyse** : bouton « Arrêter l'analyse » (ou Échap), sans redemander de mot de passe.",
+  "notes_en": "### Fix\n- You can now **stop a scan**: “Stop scan” button (or Esc), without asking for the password again.",
+  "notes_es": "### Corrección\n- Ahora se puede **detener un análisis**: botón «Detener el análisis» (o Esc), sin volver a pedir la contraseña.",
   "deb": {
-    "file": "1.3.0/laurzya-rootcheck_1.3.0_amd64.deb",
-    "sha256": "267ee3eaa24c023deeb95a4a653d8caee17f89c8df9764d6cfa07faa34d233ba"
+    "file": "1.3.1/laurzya-rootcheck_1.3.1_amd64.deb",
+    "sha256": "935034b5f7b9bdd0185d9ea0dfd931adc2bae4a4b80f973f66b7d7e17edfed74"
   }
 }
