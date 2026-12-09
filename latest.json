@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1",
-  "notes": "### Nouveautés\n- Audit Lynis : bouton **Voir le rapport complet** (toute la sortie de Lynis, à copier ou exporter en .txt).",
-  "notes_en": "### What’s new\n- Lynis audit: **View full report** button (the whole Lynis output, ready to copy or export as .txt).",
-  "notes_es": "### Novedades\n- Auditoría Lynis: botón **Ver el informe completo** (toda la salida de Lynis, para copiar o exportar en .txt).",
+  "version": "1.3.0",
+  "notes": "### Nouveautés\n- Nouveau choix **Tout (scan complet)** : rootkits, virus et audit Lynis en une seule fois, avec un seul mot de passe.\n- Export .txt du scan complet (les trois résultats) et bouton d'export de l'audit Lynis.",
+  "notes_en": "### What’s new\n- New **Everything (full scan)** choice: rootkits, viruses and Lynis audit in one go, with a single password.\n- .txt export of the full scan (all three results) and an export button for the Lynis audit.",
+  "notes_es": "### Novedades\n- Nueva opción **Todo (análisis completo)**: rootkits, virus y auditoría Lynis de una vez, con una sola contraseña.\n- Exportación en .txt del análisis completo (los tres resultados) y botón de exportación de la auditoría Lynis.",
   "deb": {
-    "file": "1.2.1/laurzya-rootcheck_1.2.1_amd64.deb",
-    "sha256": "0b8734d89d1cc51c2072fada76a6994e8b0fd1a81236771c8f99485de2adf8fc"
+    "file": "1.3.0/laurzya-rootcheck_1.3.0_amd64.deb",
+    "sha256": "267ee3eaa24c023deeb95a4a653d8caee17f89c8df9764d6cfa07faa34d233ba"
   }
 }
