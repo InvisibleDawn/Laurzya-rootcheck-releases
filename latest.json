@@ -1,10 +1,10 @@
 {
-  "version": "1.1.1",
-  "notes": "### Nouveautés\n- Laurzya Root Check devient **Laurzya Scan** : elle cherche les rootkits et les virus.\n- Rien à réinstaller : tes analyses et les mises à jour continuent comme avant.",
-  "notes_en": "### What’s new\n- Laurzya Root Check is now **Laurzya Scan**: it looks for rootkits and viruses.\n- Nothing to reinstall: your scans and updates keep working as before.",
-  "notes_es": "### Novedades\n- Laurzya Root Check pasa a llamarse **Laurzya Scan**: busca rootkits y virus.\n- Nada que reinstalar: tus análisis y las actualizaciones siguen como antes.",
+  "version": "1.2.0",
+  "notes": "### Nouveautés\n- **Audit de sécurité avec Lynis** : choisis « Audit (Lynis) » pour obtenir un indice de 0 à 100, les avertissements et des conseils expliqués simplement.\n- Export du rapport en .txt, historique des audits, détail technique pour les experts.",
+  "notes_en": "### What’s new\n- **Security audit with Lynis**: choose “Audit (Lynis)” to get an index from 0 to 100, the warnings and advice explained simply.\n- .txt report export, audit history, technical details for experts.",
+  "notes_es": "### Novedades\n- **Auditoría de seguridad con Lynis**: elige «Auditoría (Lynis)» para obtener un índice de 0 a 100, las advertencias y consejos explicados de forma sencilla.\n- Exportación del informe en .txt, historial de auditorías, detalle técnico para expertos.",
   "deb": {
-    "file": "1.1.1/laurzya-rootcheck_1.1.1_amd64.deb",
-    "sha256": "c369d37d7b1b7affc2599878c8b1a60af155ba97d83b1b7791860e69cda4753a"
+    "file": "1.2.0/laurzya-rootcheck_1.2.0_amd64.deb",
+    "sha256": "b30ba42b70564f7eda45f69d2b3085395ed7e14cc4eed4c0c9e35530d6cb8084"
   }
 }
