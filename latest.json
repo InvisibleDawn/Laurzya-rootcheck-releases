@@ -1,10 +1,10 @@
 {
-  "version": "1.2.0",
-  "notes": "### Nouveautés\n- **Audit de sécurité avec Lynis** : choisis « Audit (Lynis) » pour obtenir un indice de 0 à 100, les avertissements et des conseils expliqués simplement.\n- Export du rapport en .txt, historique des audits, détail technique pour les experts.",
-  "notes_en": "### What’s new\n- **Security audit with Lynis**: choose “Audit (Lynis)” to get an index from 0 to 100, the warnings and advice explained simply.\n- .txt report export, audit history, technical details for experts.",
-  "notes_es": "### Novedades\n- **Auditoría de seguridad con Lynis**: elige «Auditoría (Lynis)» para obtener un índice de 0 a 100, las advertencias y consejos explicados de forma sencilla.\n- Exportación del informe en .txt, historial de auditorías, detalle técnico para expertos.",
+  "version": "1.2.1",
+  "notes": "### Nouveautés\n- Audit Lynis : bouton **Voir le rapport complet** (toute la sortie de Lynis, à copier ou exporter en .txt).",
+  "notes_en": "### What’s new\n- Lynis audit: **View full report** button (the whole Lynis output, ready to copy or export as .txt).",
+  "notes_es": "### Novedades\n- Auditoría Lynis: botón **Ver el informe completo** (toda la salida de Lynis, para copiar o exportar en .txt).",
   "deb": {
-    "file": "1.2.0/laurzya-rootcheck_1.2.0_amd64.deb",
-    "sha256": "b30ba42b70564f7eda45f69d2b3085395ed7e14cc4eed4c0c9e35530d6cb8084"
+    "file": "1.2.1/laurzya-rootcheck_1.2.1_amd64.deb",
+    "sha256": "0b8734d89d1cc51c2072fada76a6994e8b0fd1a81236771c8f99485de2adf8fc"
   }
 }

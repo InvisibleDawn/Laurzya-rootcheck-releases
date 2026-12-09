@@ -3,7 +3,7 @@
 Recherche de rootkits (rkhunter), de virus (ClamAV) et audit de sécurité (Lynis) de la gamme [Laurzya](https://laurzya.com) :
 mise à jour de la base, analyse en direct, résultats expliqués simplement, export .txt. Debian et Fedora.
 
-Dernière version : **1.2.0** (français, English, español). L'application se met ensuite à jour toute seule.
+Dernière version : **1.2.1** (français, English, español). L'application se met ensuite à jour toute seule.
 
 **Debian / Laurzya Linux**
 ```
