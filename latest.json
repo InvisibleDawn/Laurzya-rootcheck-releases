@@ -1,10 +1,10 @@
 {
-  "version": "1.3.2",
-  "notes": "### Nouveautés\n- Bouton **Mettre à jour les moteurs** : rkhunter, ClamAV et Lynis avec leurs bases, en une fois.\n- Le message « Lynis n'est pas à jour » est expliqué : simple info sur Lynis, pas un problème de ton ordinateur.",
-  "notes_en": "### What’s new\n- **Update engines** button: rkhunter, ClamAV and Lynis with their databases, in one go.\n- The “Lynis is out of date” message is explained: just information about Lynis, not a problem with your computer.",
-  "notes_es": "### Novedades\n- Botón **Actualizar los motores**: rkhunter, ClamAV y Lynis con sus bases, de una vez.\n- Se explica el mensaje «Lynis no está actualizado»: solo información sobre Lynis, no un problema de tu ordenador.",
+  "version": "1.3.3",
+  "notes": "### Correction\n- Le message « ClamAV OUTDATED » est expliqué simplement : normal sur Debian, ta base de virus reste à jour.",
+  "notes_en": "### Fix\n- The “ClamAV OUTDATED” message is explained simply: normal on Debian, your virus database stays up to date.",
+  "notes_es": "### Corrección\n- Se explica el mensaje «ClamAV OUTDATED»: es normal en Debian, tu base de virus sigue al día.",
   "deb": {
-    "file": "1.3.2/laurzya-rootcheck_1.3.2_amd64.deb",
-    "sha256": "ab0f8d50b871e9308b9f9ee76edf8725bee588b7970b7a3a05d1e2f2b925d2bf"
+    "file": "1.3.3/laurzya-rootcheck_1.3.3_amd64.deb",
+    "sha256": "697e98beb9196cf8fad338c09580806e1a5634412db6edcb3c9280030e98f55a"
   }
 }
