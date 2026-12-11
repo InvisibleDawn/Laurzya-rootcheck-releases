@@ -1,10 +1,10 @@
 {
-  "version": "1.3.1",
-  "notes": "### Correction\n- On peut maintenant **arrêter une analyse** : bouton « Arrêter l'analyse » (ou Échap), sans redemander de mot de passe.",
-  "notes_en": "### Fix\n- You can now **stop a scan**: “Stop scan” button (or Esc), without asking for the password again.",
-  "notes_es": "### Corrección\n- Ahora se puede **detener un análisis**: botón «Detener el análisis» (o Esc), sin volver a pedir la contraseña.",
+  "version": "1.3.2",
+  "notes": "### Nouveautés\n- Bouton **Mettre à jour les moteurs** : rkhunter, ClamAV et Lynis avec leurs bases, en une fois.\n- Le message « Lynis n'est pas à jour » est expliqué : simple info sur Lynis, pas un problème de ton ordinateur.",
+  "notes_en": "### What’s new\n- **Update engines** button: rkhunter, ClamAV and Lynis with their databases, in one go.\n- The “Lynis is out of date” message is explained: just information about Lynis, not a problem with your computer.",
+  "notes_es": "### Novedades\n- Botón **Actualizar los motores**: rkhunter, ClamAV y Lynis con sus bases, de una vez.\n- Se explica el mensaje «Lynis no está actualizado»: solo información sobre Lynis, no un problema de tu ordenador.",
   "deb": {
-    "file": "1.3.1/laurzya-rootcheck_1.3.1_amd64.deb",
-    "sha256": "935034b5f7b9bdd0185d9ea0dfd931adc2bae4a4b80f973f66b7d7e17edfed74"
+    "file": "1.3.2/laurzya-rootcheck_1.3.2_amd64.deb",
+    "sha256": "ab0f8d50b871e9308b9f9ee76edf8725bee588b7970b7a3a05d1e2f2b925d2bf"
   }
 }
